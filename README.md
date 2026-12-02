@@ -1,6 +1,3 @@
-<div id="header" align="center" >
-  <img src="https://media.giphy.com/media/Wsju5zAb5kcOfxJV9i/giphy.gif" width="200" border-radius:"10"/>
-  </div>
 
 <div id="badges" align="center">
  
