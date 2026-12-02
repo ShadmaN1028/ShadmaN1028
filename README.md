@@ -1,4 +1,3 @@
-
 <div id="badges" align="center">
  
   
@@ -26,31 +25,40 @@
 </h1>
 
   ### 👨‍💻 About Me
- I am still a third year student studying in Rajshahi University of Engineering & Technology (RUET) from Bangladesh 🇧🇩 <br>  - 🔭 Exploring Swift<br>  - 🎮 Gaming enthusiast 🎮<br> - 💁‍♂️ Virtuoso (ISTP-A)<br>- 📧 shadmansaleheen0928@gmail.com
+ Software Engineer and CSE graduate from Rajshahi University of Engineering & Technology (RUET), Bangladesh 🇧🇩 <br>  - 🚀 Building full-stack web and mobile apps<br>  - 🎮 Gaming enthusiast 🎮<br> - 💁‍♂️ Virtuoso (ISTP-A)<br>- 📧 shadmansaleheen0928@gmail.com
  ---
- ### 🌐 Languages
+ ### 🌐 Languages & Tools
 <div style="display:flex; flex-direction:row; gap:10px;">
-<img height="32" width="32" src="https://cdn.simpleicons.org/swift/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/kotlin/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/flutter/white" /> 
 <img height="32" width="32" src="https://cdn.simpleicons.org/c/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/cplusplus/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/sharp/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/openjdk/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/python/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/latex/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/react/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/nextdotjs/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/nodedotjs/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/javascript/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/typescript/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/shadcnui/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/tailwindcss/white" />
-<img height="32" width="32" src="https://cdn.simpleicons.org/html5/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/php/white" /> 
+<img height="32" width="32" src="https://cdn.simpleicons.org/swift/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/kotlin/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/dart/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/react/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/nextdotjs/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/flutter/white" /> 
+<img height="32" width="32" src="https://cdn.simpleicons.org/expo/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/tailwindcss/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/shadcnui/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/html5/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/nodedotjs/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/express/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/bun/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/postgresql/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/mysql/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/prisma/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/docker/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/linux/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/git/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/unity/white" />
 <img height="32" width="32" src="https://cdn.simpleicons.org/figma/white" />
+<img height="32" width="32" src="https://cdn.simpleicons.org/latex/white" />
  
  </div>
 
@@ -69,10 +77,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShadmaN1028/ShadmaN1028/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShadmaN1028/ShadmaN1028/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/ShadmaN1028/ShadmaN1028/output/github-snake.svg" />
 </picture>
 
 
 ---
-
-
